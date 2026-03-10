@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — PlanEJA</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #F5F0E8;
+      color: #2D2D2D;
+      line-height: 1.7;
+      padding: 24px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: #2D8B4E;
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #888;
+      font-size: 0.9rem;
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      color: #2D8B4E;
+      font-size: 1.2rem;
+      margin-top: 28px;
+      margin-bottom: 8px;
+      border-bottom: 2px solid #E0D8CC;
+      padding-bottom: 4px;
+    }
+
+    p,
+    li {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight {
+      background: #fff;
+      border-left: 4px solid #2D8B4E;
+      padding: 12px 16px;
+      margin: 16px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    a {
+      color: #2D8B4E;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid #E0D8CC;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Política de Privacidade</h1>
+    <p class="subtitle">PlanEJA — Aplicativo de Gestão Financeira Pessoal<br>Última atualização: 10 de março de 2026</p>
+
+    <p>O PlanEJA respeita a sua privacidade. Esta política explica, de forma simples e direta, quais dados coletamos,
+      por que coletamos e como protegemos suas informações.</p>
+
+    <h2>1. Dados que coletamos</h2>
+    <p>Para o funcionamento do aplicativo, coletamos apenas os dados que você nos fornece voluntariamente:</p>
+    <ul>
+      <li><strong>Dados de cadastro:</strong> nome, nome de usuário e senha (armazenada de forma criptografada)</li>
+      <li><strong>Dados financeiros:</strong> renda mensal, número de dependentes, gastos fixos, gastos variáveis,
+        entradas de renda, metas de economia e reserva de emergência</li>
+      <li><strong>Mensagens do chat:</strong> conversas com o assistente financeiro "Parceiro"</li>
+    </ul>
+
+    <div class="highlight">
+      <strong>O que NÃO coletamos:</strong> localização (GPS), fotos, contatos, dados de outros aplicativos,
+      identificadores de publicidade ou quaisquer dados de terceiros.
+    </div>
+
+    <h2>2. Como usamos seus dados</h2>
+    <ul>
+      <li><strong>Funcionamento do app:</strong> seus dados financeiros são usados exclusivamente para calcular
+        orçamentos, exibir gráficos e gerar recomendações dentro do próprio aplicativo</li>
+      <li><strong>Chat com IA:</strong> quando você conversa com o "Parceiro", suas mensagens e um resumo financeiro
+        (sem sua senha) são enviados à API da OpenAI para gerar respostas personalizadas. A OpenAI não armazena esses
+        dados para treinamento de modelos</li>
+      <li><strong>Autenticação:</strong> sua senha é criptografada com bcrypt antes de ser armazenada e nunca é lida ou
+        compartilhada em texto puro</li>
+    </ul>
+
+    <h2>3. Armazenamento e segurança</h2>
+    <ul>
+      <li>Seus dados são armazenados em um banco de dados PostgreSQL protegido com criptografia SSL</li>
+      <li>O acesso ao banco é restrito ao servidor backend do aplicativo — não há acesso direto público</li>
+      <li>Row Level Security (RLS) está ativo em todas as tabelas para proteção adicional</li>
+      <li>Sessões de login utilizam cookies seguros (httpOnly, secure em produção)</li>
+    </ul>
+
+    <h2>4. Compartilhamento de dados</h2>
+    <p>Não vendemos, alugamos ou compartilhamos seus dados pessoais com terceiros para fins de marketing ou publicidade.
+    </p>
+    <p>O único serviço externo que recebe dados é a <strong>API da OpenAI</strong>, utilizada exclusivamente para o
+      funcionamento do chat com IA, conforme descrito na seção 2.</p>
+
+    <h2>5. Seus direitos</h2>
+    <p>Você tem o direito de:</p>
+    <ul>
+      <li><strong>Acessar</strong> todos os seus dados pessoais a qualquer momento pelo próprio aplicativo</li>
+      <li><strong>Corrigir</strong> suas informações pessoais (nome, renda, dependentes) nas configurações do app</li>
+      <li><strong>Excluir</strong> sua conta e todos os dados associados — entre em contato conosco e realizaremos a
+        exclusão completa</li>
+    </ul>
+
+    <h2>6. Dados de menores</h2>
+    <p>O PlanEJA é destinado a maiores de 16 anos. Não coletamos intencionalmente dados de menores de 16 anos sem o
+      consentimento de um responsável legal.</p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>Podemos atualizar esta política periodicamente. Publicaremos a versão atualizada nesta mesma página com a data da
+      alteração.</p>
+
+    <h2>8. Contato</h2>
+    <p>Para dúvidas, solicitações de exclusão de dados ou exercício dos seus direitos, entre em contato:</p>
+    <p><strong>E-mail:</strong> alessandro.haber@beityaacov.com.br</p>
+
+    <footer>
+      <p>© 2026 PlanEJA. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+
+</html>
